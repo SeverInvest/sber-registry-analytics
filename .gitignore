@@ -1,0 +1,20 @@
+# === Реестры ===
+*.txt
+*.csv
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Virtual environment ===
+.venv/
+venv/
+
+# === IDE ===
+.vscode/
+.idea/
+
+# === OS ===
+.DS_Store
